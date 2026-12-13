@@ -1,4 +1,3 @@
-
 /************************************************************
  INTELLIGENT SOLAR ENERGY MONITORING AND MANAGEMENT SYSTEM
  FINAL ADVANCED ENGINEERING EDITION
@@ -38,11 +37,11 @@
 // 1. WIFI AND N8N CONFIGURATION
 // =========================================================
 
-const char* WIFI_SSID = "SolarMonitor";
-const char* WIFI_PASSWORD = "SolarDemo2026";
+const char* WIFI_SSID = "YOUR_WIFI_SSID";
+const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";
 
 const char* N8N_URL =
-  "http://192.168.137.1:5678/webhook/solar-alert";
+  "http://YOUR_N8N_HOST:5678/webhook/solar-alert";
 
 const bool N8N_ENABLED = true;
 const bool ENABLE_EMAIL = true;
